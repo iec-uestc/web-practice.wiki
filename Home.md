@@ -14,5 +14,9 @@
 ## git相关
   + [廖雪峰git教程](http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
 
-
 ## 测试相关
+
+## websocket
+[js中的websocket（可以作为客户端）](http://socket.io/)
+[flask作者关于websocket的文章](https://blog.miguelgrinberg.com/post/easy-websockets-with-flask-and-gevent)
+[在flask中使用websocket](https://github.com/miguelgrinberg/Flask-SocketIO)
