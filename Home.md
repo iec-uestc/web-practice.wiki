@@ -20,3 +20,4 @@
 + [js中的websocket（可以作为客户端）](http://socket.io/)
 + [flask作者关于websocket的文章](https://blog.miguelgrinberg.com/post/easy-websockets-with-flask-and-gevent)
 + [在flask中使用websocket](https://github.com/miguelgrinberg/Flask-SocketIO)
++ [逼乎上关于websocket的讨论](https://www.zhihu.com/question/20215561)
