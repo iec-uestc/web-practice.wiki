@@ -21,3 +21,4 @@
 + [flask作者关于websocket的文章](https://blog.miguelgrinberg.com/post/easy-websockets-with-flask-and-gevent)
 + [在flask中使用websocket](https://github.com/miguelgrinberg/Flask-SocketIO)
 + [逼乎上关于websocket的讨论](https://www.zhihu.com/question/20215561)
++ [django如何支持websocket等新特性](https://channels.readthedocs.io/en/stable/index.html)
